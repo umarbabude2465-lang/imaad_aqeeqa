@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17100b">
+<title>Aqeeqah Mubarak | Imaad NiyamatBadsha Wastad</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Amiri:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--gold:#d9b66e;--pale:#f5e6bd;--cream:#fff8e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{margin:0;background:#100d09;color:var(--cream);font-family:Montserrat,Arial,sans-serif}
+.page{min-height:100svh;display:flex;position:relative;scroll-snap-align:start;overflow:hidden;padding:28px 18px 42px;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 35%,#49331c 0,#24190f 48%,#100d09 100%)}
+.page.active{animation:fade .8s ease}
+.page:before,.page:after{content:"";position:absolute;inset:14px;border:1px solid #b58b48;pointer-events:none}
+.page:after{inset:21px;border-color:#8c6937;opacity:.55}
+.content{width:min(760px,100%);position:relative;z-index:1;padding:28px 18px}
+.ornament{color:var(--gold);font-size:25px;letter-spacing:10px;margin:4px 0 18px}
+.arabic{font-family:Amiri,serif;font-size:clamp(27px,5vw,42px);line-height:1.8;color:var(--pale);direction:rtl}
+.translation{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;color:#e5d2a9}
+.kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#d6b777;margin:22px 0 10px}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:500;color:#f4dfae;margin:10px 0}
+h1{font-size:clamp(43px,9vw,76px);line-height:1}h2{font-size:clamp(34px,7vw,54px)}
+p{font-size:14px;line-height:1.9;color:#eee1c7}
+.rule{width:130px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:23px auto}
+.name{font-family:"Cormorant Garamond",serif;font-size:clamp(29px,6vw,43px);color:#f7e5b9;margin:16px 0 4px}
+button{border:1px solid var(--gold);background:linear-gradient(135deg,#9c7137,#e0c17b,#9c7137);color:#20160b;padding:14px 24px;font:600 10px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer;margin:12px 5px;transition:.25s}
+button:hover{transform:translateY(-2px);box-shadow:0 8px 25px #0008}
+button.secondary{background:transparent;color:var(--pale)}
+.door-wrap{display:flex;justify-content:center;gap:5px;margin:28px auto 18px;perspective:900px;width:min(340px,85vw);height:150px}
+.door{flex:1;border:2px solid #d7b36d;background:linear-gradient(90deg,#2c1b0e,#76502a,#2c1b0e);box-shadow:inset 0 0 0 5px #4d321b,inset 0 0 0 7px #c49b58;transition:transform 5s ease;position:relative}
+.door:before{content:"۞";position:absolute;inset:0;display:grid;place-items:center;color:#e8ca87;font-size:42px}
+.door.left{transform-origin:left}.door.right{transform-origin:right}
+.doors-open .door.left{transform:rotateY(-105deg)}.doors-open .door.right{transform:rotateY(105deg)}
+.detail{border-top:1px solid #9e7945;border-bottom:1px solid #9e7945;padding:18px 10px;margin:22px auto;max-width:560px}
+.detail strong{display:block;color:#f0d59a;font-size:12px;letter-spacing:2px;margin:8px 0}
+.date{font-family:"Cormorant Garamond",serif;font-size:clamp(27px,6vw,39px);color:#f6e4b9}
+.hijri{color:#dfc38c;font-size:15px;margin-top:8px}
+.venue{font-family:"Cormorant Garamond",serif;font-size:24px;color:#f4dfae;line-height:1.3}
+.marathi{font-size:15px;color:#e8d4ad}
+.footer{font-size:10px;letter-spacing:2px;color:#bca477;margin-top:25px}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#e4c27a 1px,transparent 1px);background-size:74px 74px;opacity:.12}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:480px){.content{padding:24px 12px}.page:before{inset:9px}.page:after{inset:15px}}
+</style>
+<style id="ivory-champagne-theme">
+:root{
+  --gold:#b89555; --pale:#d8bd85; --cream:#3c3328;
+}
+body{background:#f7f1e6;color:#3c3328}
+.page{
+  background:
+    radial-gradient(ellipse at 50% 18%,rgba(255,255,255,.98) 0%,rgba(249,243,231,.96) 48%,#eee2ce 100%);
+}
+.page:before{border:1.5px solid #c4a66d}
+.page:after{border-color:#d8c49b;opacity:.9}
+.content{background:rgba(255,252,245,.56);border:1px solid rgba(184,149,85,.28);border-radius:48% 48% 12px 12px / 9% 9% 12px 12px;box-shadow:0 12px 42px rgba(99,75,38,.08)}
+.ornament{color:#b89555}
+.arabic{color:#8b7044}
+.translation,p{color:#51483c}
+.kicker{color:#987744}
+h1,h2,.name,.date,.venue{color:#254b3d}
+.hijri,.marathi{color:#8b7044}
+.detail{border-color:#c5a66b}
+.detail strong{color:#8b7044}
+.rule{background:linear-gradient(90deg,transparent,#b89555,transparent)}
+.footer{color:#8b7959}
+button{
+ border:1px solid #b89555;
+ background:linear-gradient(135deg,#b89555,#ead9ae,#b89555);
+ color:#263e33;box-shadow:0 5px 16px rgba(94,70,35,.12)
+}
+button.secondary{background:#fffaf0;color:#315443}
+.door{border-color:#c5a66b;background:linear-gradient(90deg,#254638,#54725d,#254638);box-shadow:inset 0 0 0 5px #315443,inset 0 0 0 7px #d2b77d}
+.door:before{color:#f1dfb8}
+.stars{opacity:.08}
+.arch-ornament{font-size:34px;line-height:1;color:#b89555;letter-spacing:8px;margin:4px 0 12px}
+.location-button{
+ display:flex;align-items:center;justify-content:center;gap:12px;
+ width:min(100%,560px);min-height:82px;margin:24px auto 14px;
+ padding:20px 18px;border:2px solid #b89555;border-radius:12px;
+ background:linear-gradient(135deg,#214b3b,#38634d 55%,#214b3b);
+ color:#fff8e8;font:700 15px Montserrat,Arial,sans-serif;
+ letter-spacing:2px;text-decoration:none;text-transform:uppercase;
+ box-shadow:0 10px 26px rgba(34,72,54,.24)
+}
+.location-button .pin{font-size:30px;line-height:1}
+.location-button small{display:block;font-size:10px;letter-spacing:1.5px;font-weight:400;margin-top:5px;color:#f1dfb8}
+ .countdown-card{
+  width:min(100%,560px);min-height:82px;margin:14px auto 18px;padding:10px 14px;
+  border:2px solid #b89555;border-radius:12px;
+  background:linear-gradient(135deg,#fffaf0,#f2e6cb,#fffaf0);
+  box-shadow:0 5px 16px rgba(94,70,35,.12);color:#315443
+ }
+ .countdown-caption{font-size:9px;letter-spacing:2px;font-weight:600;color:#8b7044;margin-bottom:7px}
+ .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;align-items:center}
+ .countdown-unit{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+ .countdown-number{font-family:"Cormorant Garamond",serif;font-size:clamp(19px,4vw,25px);font-weight:700;color:#254b3d}
+ .countdown-label{font-size:8px;letter-spacing:1px;color:#8b7044;margin-top:3px}
+ @media(max-width:480px){.countdown-card{min-height:88px;padding:10px 8px}.countdown-caption{font-size:8px}.countdown-number{font-size:21px}.countdown-label{font-size:7px}}
+.action-note{font-size:11px;color:#77684f;margin:6px auto 12px}
+@media(max-width:480px){
+ .location-button{min-height:88px;font-size:14px;padding:18px 10px}
+ .location-button .pin{font-size:32px}
+}
+</style>
+
+</head>
+<body>
+<audio id="bgmusic" loop preload="auto">
+  <source src="ringtone_from_video.mp3.mpeg">
+</audio>
+<section class="page active" id="page1"><div class="stars"></div><div class="content">
+<div class="arch-ornament">⌒ ۞ ⌒</div><div class="ornament">✧ ❦ ✧</div><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div class="translation">In the Name of Allah, the Most Gracious, the Most Merciful.</div>
+<div class="kicker">With the blessings of Almighty Allah</div><h1>The Grand<br>Welcome</h1><div class="rule"></div>
+<p>You Are Cordially Invited</p><h2>AQEEQAH MUBARAK</h2><p>To celebrate a beautiful and blessed occasion in our family.</p>
+<div class="door-wrap" id="doors"><div class="door left"></div><div class="door right"></div></div>
+<button id="openDoors">Open the Royal Doors ✦</button><button class="secondary" id="musicToggle" aria-label="Toggle background music">♫ Music: On</button><div class="footer">WITH LOVE · DUAS · BARAKAH</div>
+</div></section>
+<section class="page" id="page2"><div class="stars"></div><div class="content">
+<div class="arch-ornament">⌒ ۞ ⌒</div><div class="ornament">۞ ✧ ۞</div><div class="arabic">الحمد لله</div><div class="kicker">Our little blessing</div><h2>Alhamdulillah!</h2><div class="rule"></div>
+<p>With immense happiness and gratitude to Almighty Allah, we are delighted to invite you and your family to the blessed Aqeeqah ceremony of our beloved child.</p>
+<div class="name">Imaad NiyamatBadsha Wastad</div><p>Son of NiyamatBadsha Wastad</p><div class="rule"></div>
+<p>Your presence, duas and blessings will make this special occasion even more memorable for our family.</p>
+<p><em>With love,</em><br><strong style="color:#f0d59a">Shaukat Ali Wastad &amp; Family</strong></p>
+<div class="footer">PLEASE SCROLL DOWN TO CONTINUE</div><div class="footer">A LITTLE BLESSING · A LIFETIME OF DUAS</div>
+</div></section>
+<section class="page" id="page3"><div class="stars"></div><div class="content">
+<div class="arch-ornament">⌒ ۞ ⌒</div><div class="ornament">✧ ❦ ✧</div><div class="kicker">The special day</div><h2>Aqeeqah Ceremony</h2>
+<div class="detail"><div class="kicker" style="margin:0 0 8px;font-size:13px;letter-spacing:2px">Inshallah · إن شاء الله</div><div class="date">Thursday, 24 December 2026</div><div class="hijri">15 Rajjab 1448 Hijri</div><strong>TIME</strong><div class="date" style="font-size:28px">7:00 PM</div>
+
+<div class="detail"><strong>VENUE</strong><div class="venue">Kranti Veer Lahuji Vastad Sanskrutik Hall</div><div class="marathi">क्रांती वीर लहुजी वस्ताद सांस्कृतिक हॉल</div></div>
+<a class="location-button" id="liveLocation"
+ href="https://www.google.com/maps/dir/?api=1&amp;destination=Kranti%20Veer%20Lahuji%20Vastad%20Sanskrutik%20Hall%2C%20Pune%2C%20India"
+ target="_blank" rel="noopener" aria-label="Get GPS directions to the venue in Google Maps">
+ <span class="pin">📍</span><span>GPS DIRECTIONS TO VENUE<small>Tap here to navigate to the hall in Google Maps</small></span>
+</a>
+<p class="action-note">Google Maps will show the route from your current location.</p>
+
+<div class="countdown-card" aria-label="Countdown to the Aqeeqah celebration">
+ <div class="countdown-caption">COUNTDOWN TO THE CELEBRATION</div>
+ <div class="countdown" id="countdown" aria-live="polite">
+  <div class="countdown-unit"><span class="countdown-number" id="days">--</span><span class="countdown-label">DAYS</span></div>
+  <div class="countdown-unit"><span class="countdown-number" id="hours">--</span><span class="countdown-label">HOURS</span></div>
+  <div class="countdown-unit"><span class="countdown-number" id="minutes">--</span><span class="countdown-label">MINUTES</span></div>
+  <div class="countdown-unit"><span class="countdown-number" id="seconds">--</span><span class="countdown-label">SECONDS</span></div>
+ </div>
+</div>
+
+<div class="kicker">Special Invitation</div><p>Your gracious presence will be a source of happiness and blessings for us.</p>
+<p>We look forward to celebrating this blessed occasion with you and your family.</p><div class="rule"></div><h2 style="font-size:32px">JazakAllahu Khairan Kasira</h2>
+<p>With warm regards,<br><strong style="color:#f0d59a">Shaukat Ali Wastad &amp; Family</strong></p>
+
+<button class="secondary" id="share">Share Invitation</button>
+
+<div class="footer">MAY ALLAH BLESS THIS OCCASION WITH BARAKAH</div>
+</div></section>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+const music=document.getElementById('bgMusic');
+const musicToggle=document.getElementById('musicToggle');
+let musicStarted=false;
+async function startMusic(){
+  try { await music.play(); musicStarted=true; musicToggle.textContent='♫ Music: On'; }
+  catch(e) { musicToggle.textContent='♫ Tap for Music'; }
+}
+document.getElementById('openDoors').addEventListener('click',()=>{
+  document.getElementById('doors').classList.add('doors-open');
+  startMusic();
+  setTimeout(()=>document.getElementById('page2').scrollIntoView({behavior:'smooth'}),5000);
+});
+musicToggle.addEventListener('click',async()=>{
+  if(music.paused){await startMusic();}
+  else {music.pause();musicToggle.textContent='♫ Music: Off';}
+});
+const eventTime = new Date('2026-12-24T19:00:00+05:30').getTime();
+function updateCountdown(){
+  const remaining = eventTime - Date.now();
+  const countdown = document.getElementById('countdown');
+  if(remaining <= 0){
+    countdown.innerHTML = '<div class="countdown-unit" style="grid-column:1/-1"><span class="countdown-number" style="font-size:25px">Aqeeqah Mubarak!</span><span class="countdown-label">THE CELEBRATION DAY IS HERE</span></div>';
+    return;
+  }
+  const days = Math.floor(remaining / 86400000);
+  const hours = Math.floor((remaining % 86400000) / 3600000);
+  const minutes = Math.floor((remaining % 3600000) / 60000);
+  const seconds = Math.floor((remaining % 60000) / 1000);
+  document.getElementById('days').textContent = days;
+  document.getElementById('hours').textContent = String(hours).padStart(2,'0');
+  document.getElementById('minutes').textContent = String(minutes).padStart(2,'0');
+  document.getElementById('seconds').textContent = String(seconds).padStart(2,'0');
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+
+document.getElementById('share').addEventListener('click',async()=>{const data={title:'Aqeeqah Mubarak',text:'You are invited to the Aqeeqah ceremony of Imaad NiyamatBadsha Wastad on Thursday, 24 December 2026 at 7:00 PM.'};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(data.text);alert('Invitation details copied.')}catch(e){alert(data.text)}}});
+
+if (shareBtn) {
+    shareBtn.addEventListener('click', handleShare);
+    shareBtn.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            handleShare(event);
+        }
+    });
+}
+
+</script></body></html>
